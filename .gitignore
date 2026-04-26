@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contain secrets!)
+.env
+.env.local
+.env.*.local
+
+# Build output
+frontend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Package lock (optional — remove this line if you want deterministic installs)
+# package-lock.json
